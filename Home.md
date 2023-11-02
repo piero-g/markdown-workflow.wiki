@@ -7,7 +7,7 @@ _**Work in progress!**_
 _(wishlist... red links are not yet available)_
 
 - [[setting up the working directory|setup]]
-- [[metadata and settings]] (YAML)
+- [[metadata and settings|metadata-settings]] (YAML)
 - [[image processing]]
 - [[pagination]]
 - ...
